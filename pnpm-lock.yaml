@@ -21,8 +21,8 @@ importers:
         specifier: ^19.2.4
         version: 19.2.4(react@19.2.4)
       srvx:
-        specifier: ^0.11.3
-        version: 0.11.3
+        specifier: ^0.11.13
+        version: 0.11.13
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.1.18
@@ -1311,8 +1311,8 @@ packages:
     resolution: {integrity: sha512-i5uvt8C3ikiWeNZSVZNWcfZPItFQOsYTUAOkcUPGd8DqDy1uOUikjt5dG+uRlwyvR108Fb9DOd4GvXfT0N2/uQ==}
     engines: {node: '>= 12'}
 
-  srvx@0.11.3:
-    resolution: {integrity: sha512-QnQwqpNcu+nVkpRv/CI+mtHNcYNc6SR/A0J7EB22KINixRf2sbjFFu7U3rNrBPWmVhjicEuH9+1rEIDHw8CDeA==}
+  srvx@0.11.13:
+    resolution: {integrity: sha512-oknN6qduuMPafxKtHucUeG32Q963pjriA5g3/Bl05cwEsUe5VVbIU4qR9LrALHbipSCyBe+VmfDGGydqazDRkw==}
     engines: {node: '>=20.16.0'}
     hasBin: true
 
@@ -2029,7 +2029,7 @@ snapshots:
       cheerio: 1.2.0
       exsolve: 1.0.8
       pathe: 2.0.3
-      srvx: 0.11.3
+      srvx: 0.11.13
       tinyglobby: 0.2.15
       ufo: 1.6.3
       vite: 8.0.0-beta.13(esbuild@0.27.3)(jiti@2.6.1)(tsx@4.21.0)
@@ -2319,7 +2319,7 @@ snapshots:
   h3@2.0.1-rc.14:
     dependencies:
       rou3: 0.7.12
-      srvx: 0.11.3
+      srvx: 0.11.13
 
   htmlparser2@10.1.0:
     dependencies:
@@ -2597,7 +2597,7 @@ snapshots:
 
   source-map@0.7.6: {}
 
-  srvx@0.11.3: {}
+  srvx@0.11.13: {}
 
   tailwindcss@4.1.18: {}
 
