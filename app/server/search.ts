@@ -22,7 +22,7 @@ async function getAllCharacters() {
 }
 
 export const searchCharacters = createServerFn({ method: "GET" })
-  .inputValidator((query: string) => query)
+  .validator((query: string) => query)
   .handler(async ({ data: query }) => {
     const allCharacters = await getAllCharacters();
 
